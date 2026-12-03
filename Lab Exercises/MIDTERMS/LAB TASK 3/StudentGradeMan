@@ -1,14 +1,18 @@
+
+ // Step 1: Import Scanner and declare the class
 import java.util.Scanner;
 
 public class StudentGradeMan {
 
 
+    // Step 2: Get the average of the three grades
     public static double getAverage(double grade1, double grade2, double grade3) {
         double arvg = 0;
         arvg = (grade1 + grade2 + grade3) / 3;
         return arvg;
     }
 
+    // Step 3: Check if the student passed or failed
     public static String getRemark(double arvg) {
         if (arvg >= 60){
             return "Passed";
@@ -17,6 +21,7 @@ public class StudentGradeMan {
         }
     }
 
+     // Step 4: Display the student's information
      public static void studInfo(String studentNumber, String studentName, String studentCourse,String yearLevel) {
         System.out.println("-----------------------------------------------------");
         System.out.println("SAMPLE OUTPUT:                                       ");
@@ -28,6 +33,7 @@ public class StudentGradeMan {
         System.out.println("-----------------------------------------------------");
      }
 
+    // Step 5: Get the grade equivalent using letter or numerical grading
     public static String getEquiv(double arvg, char choice) {
     String equiv = "";
     
@@ -70,6 +76,7 @@ public class StudentGradeMan {
             return equiv;
     }
 
+    // Step 6: Display the average, grade and remarks
     public static void displayResult(double arvg, String remark, char choice) {
     
         System.out.printf("Average is                          : %.2f\n", arvg);
@@ -77,6 +84,7 @@ public class StudentGradeMan {
         System.out.println("Remarks                             : " + remark);
     }
 
+    // Step 7: Get the student's inputs and call the necessary methods
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -113,6 +121,8 @@ public class StudentGradeMan {
         System.out.println("-----------------------------------------------------");
         displayResult(arvg, getRemark(arvg), choice); //seq 3
         System.out.println("-----------------------------------------------------");
+
+        // Step 8: Close Scanner and end the program
         sc.close();
     }
 }
